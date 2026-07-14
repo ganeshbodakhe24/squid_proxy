@@ -1,0 +1,17 @@
+services:
+
+  squid:
+
+    image: ubuntu/squid:latest
+
+    container_name: squid-proxy
+
+    restart: unless-stopped
+
+    ports:
+      - "3128:3128"
+
+    volumes:
+      - ./squid.conf:/etc/squid/squid.conf
+      - ./cache:/var/spool/squid
+      - ./server_logs:/var/log/squid

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Access Denied</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f5f5f5;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+
+        .container{
+            width:650px;
+            background:white;
+            border-radius:10px;
+            box-shadow:0 0 15px rgba(0,0,0,.15);
+            padding:40px;
+        }
+
+        h1{
+            color:#d32f2f;
+            margin-top:0;
+        }
+
+        hr{
+            margin:20px 0;
+        }
+
+        .info{
+            background:#fff3cd;
+            padding:15px;
+            border-left:5px solid #ffc107;
+            margin-top:20px;
+        }
+
+        footer{
+            margin-top:30px;
+            font-size:14px;
+            color:#666;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚫 Access Denied</h1>
+
+<p>
+The website you are trying to access has been blocked by the network security policy.
+</p>
+
+<hr>
+
+<p>
+<strong>Reason:</strong> Access to this website is restricted.
+</p>
+
+<p>
+<strong>Requested Website:</strong> %U
+</p>
+
+<p>
+<strong>Date & Time:</strong> %T
+</p>
+
+<div class="info">
+
+If you believe this website has been blocked by mistake, please contact your network administrator.
+
+</div>
+
+<footer>
+
+Forward Proxy Demo using Squid<br>
+Administrator: Ganesh Bodakhe
+
+</footer>
+
+</div>
+
+</body>
+</html>

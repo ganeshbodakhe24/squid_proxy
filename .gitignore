@@ -1,0 +1,15 @@
+# Squid runtime cache
+cache/
+
+# Squid logs
+server_logs/
+
+# Optional OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Docker
+*.log
